@@ -1,0 +1,13 @@
+# GitHub Pages SPA fallback
+# When using GitHub Pages with a Vite SPA, we need to rewrite all requests to index.html
+# This is handled by the 404.html file
+
+# Treat all files as text
+* text=auto
+
+# Force line ending normalization
+*.js text eol=lf
+*.mjs text eol=lf
+
+# Skip git for build artifacts (handled by GitHub Actions)
+dist/ export-ignore

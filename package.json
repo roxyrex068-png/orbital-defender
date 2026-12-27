@@ -1,0 +1,27 @@
+{
+  "name": "orbital-defender",
+  "version": "1.0.0",
+  "description": "A minimalist space survival browser game",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "html5",
+    "game",
+    "phaser",
+    "browser-game"
+  ],
+  "author": "Claude Code",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "playwright": "^1.66.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
